@@ -14,6 +14,7 @@ NOTICE = (
 
 
 def deliver() -> None:
+    # Same bytes to the output file and to stdout, every run.
     destination = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(destination, exist_ok=True)
     path = os.path.join(destination, "entry.txt")
